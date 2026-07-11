@@ -1,0 +1,24 @@
+[project]
+name = "muninn"
+version = "0.1.0"
+description = "Training-free caching wrapper that accelerates trajectory diffusion planners with certified deviation budgets"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Gokul Puthumanaillam" }]
+keywords = ["diffusion", "planning", "robotics", "caching", "conformal-prediction"]
+dependencies = [
+    "numpy",
+    "torch",
+    "scikit-learn",
+]
+
+[project.urls]
+Repository = "https://github.com/gokulp01/mun_pvt"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["muninn"]
