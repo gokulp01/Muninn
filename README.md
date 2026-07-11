@@ -33,11 +33,15 @@ pipeline.
 
 <br clear="right"/>
 
-https://github.com/gokulp01/mun_pvt/raw/muninn-package/assets/teaser.mp4
+
+https://github.com/user-attachments/assets/8c9b8a22-7c50-4370-b660-6e21d25709b8
+
+
+
 
 <p align="center">
   <img src="assets/alg.png" width="49%" alt="Muninn caching policy (Algorithm 1)"/>
-  <img src="assets/alg-fig.png" width="49%" alt="Probe features and per-step error scores"/>
+  <img src="assets/alg-fig.png" width="41%" alt="Probe features and per-step error scores"/>
 </p>
 
 ## Table of contents
