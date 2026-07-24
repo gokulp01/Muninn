@@ -1,5 +1,7 @@
 # Muninn: Your Trajectory Diffusion Model But Faster
 
+🏆 News: Muninn won the Outstanding Student Paper Award at RSS 2026!
+
 <img src="assets/teaser.png" align="right" width="380" alt="Muninn teaser"/>
 
 Diffusion-based trajectory planners can synthesize rich, multimodal robot
